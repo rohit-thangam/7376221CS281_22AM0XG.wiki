@@ -136,6 +136,17 @@ docker compose stop
 
 ![image](https://github.com/user-attachments/assets/f0fae908-8073-41e8-b55c-e6c949544be1)
 
+Final ML Application Deployment
+
+Dockerfile
+
+![image](https://github.com/user-attachments/assets/0fbeb27b-4ade-4f52-9f56-5d7cba5f5af0)
+
+app building
+
+![image](https://github.com/user-attachments/assets/29b0bd96-e6f2-4250-94ac-65f3da2a50bd)
+
+![image](https://github.com/user-attachments/assets/7742ac69-8679-4398-9727-f5978a6000c6)
 
 
 
