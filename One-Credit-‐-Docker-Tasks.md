@@ -116,6 +116,26 @@ docker logout
 
 ![image](https://github.com/user-attachments/assets/d6520f24-0795-4bb6-ad1b-ea3b739303bb)
 
+3. Compose yml
+
+docker compose ps
+
+![image](https://github.com/user-attachments/assets/da498270-d730-4f1b-b8ca-d0e1bf56914c)
+
+docker compose down
+
+![image](https://github.com/user-attachments/assets/39f3c115-9723-4a84-befa-335ef4286a31)
+
+docker compose up
+
+![image](https://github.com/user-attachments/assets/7b40aca4-d889-4fa1-8f10-45141a23d582)
+
+![image](https://github.com/user-attachments/assets/453aca6f-7c77-41dd-a32e-2d9a2985c6d7)
+
+docker compose stop 
+
+![image](https://github.com/user-attachments/assets/f0fae908-8073-41e8-b55c-e6c949544be1)
+
 
 
 
