@@ -148,8 +148,6 @@ app building
 
 ![image](https://github.com/user-attachments/assets/7742ac69-8679-4398-9727-f5978a6000c6)
 
-![image](https://github.com/user-attachments/assets/ac956b9b-cb90-42fc-9fbf-de9ea4d76638)
-
 Pushing the files to docker
 
 ![image](https://github.com/user-attachments/assets/4c7e1e64-ad3c-44ad-96f4-89c151af438e)
