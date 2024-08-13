@@ -47,5 +47,75 @@ Working with Flask App
 
 ![image](https://github.com/user-attachments/assets/f7fa18a6-fc4b-44fb-93a8-8babdcc8b69e)
 
+docker inspect nginx
+
+![image](https://github.com/user-attachments/assets/3ebd02fd-6780-4f1a-9218-4a5ad4feac91)
+
+![image](https://github.com/user-attachments/assets/16f18754-cc50-4d8d-8b43-75c13c3c4d93)
+
+docker run iginx
+
+![image](https://github.com/user-attachments/assets/dc24a71b-5062-42a9-b9fd-31beb5d223e2)
+
+docker ps
+
+![image](https://github.com/user-attachments/assets/5e55c29a-72ba-43eb-80d1-fcd207909bd6)
+
+docker start
+
+![image](https://github.com/user-attachments/assets/7bedd7ad-2973-485c-8092-8f95ba21bca4)
+
+docker -ps
+
+![image](https://github.com/user-attachments/assets/84ae582c-fc8d-48f4-9268-334537393705)
+
+docker stop
+
+![image](https://github.com/user-attachments/assets/2fdaac9d-1466-4eff-b8c5-0d8728c83337)
+
+docker restart
+
+![image](https://github.com/user-attachments/assets/956afdb3-d9b6-466e-9866-318a2867a518)
+
+docker logs
+
+![image](https://github.com/user-attachments/assets/5232f2e7-96b5-4e57-843e-88911b07bf73)
+
+![image](https://github.com/user-attachments/assets/207bd413-2a1b-4c7e-982a-c752aa8903ea)
+
+docker rm
+
+![image](https://github.com/user-attachments/assets/6495cba0-2f56-49f8-a914-bbcaafe564e7)
+
+docker run -itd -p 7000:80 nginx
+
+![image](https://github.com/user-attachments/assets/30056a0b-6da3-476f-96fc-b54c1a490d94)
+
+![image](https://github.com/user-attachments/assets/420676eb-9df8-4497-99ea-268f23f057cf)
+
+docker inspect nginx
+
+![image](https://github.com/user-attachments/assets/44bd6bfd-a477-404f-a657-3b05424fe5e4)
+
+docker history
+
+![image](https://github.com/user-attachments/assets/d269c179-5566-487c-892d-6fe60f0aca14)
+
+docker system prune 
+
+![image](https://github.com/user-attachments/assets/6e6c960a-8cdc-4901-b03c-d9cd452ed01e)
+
+docker logout
+
+![image](https://github.com/user-attachments/assets/f02f78b3-f975-4845-8b85-0438668cec37)
+
+
+![image](https://github.com/user-attachments/assets/a42694bf-cdf4-422e-9ff7-1b2128e282ce)
+
+#Building Docker File 
+
+![image](https://github.com/user-attachments/assets/d6520f24-0795-4bb6-ad1b-ea3b739303bb)
+
+
 
 
